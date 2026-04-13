@@ -1,0 +1,6 @@
+Linux Basic Commands
+
+ls
+cd
+mkdir
+chown
